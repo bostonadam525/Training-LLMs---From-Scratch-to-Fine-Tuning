@@ -72,3 +72,18 @@
     * The main focus is on Usability and Simplicity
     * Interoperability and Integration with Hugging Face ecosystem. 
 
+
+---
+# Resources
+
+## Unsloth
+- Great resource for fine tuning with PEFT and other techniques
+
+1. Datasets: https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/datasets-guide
+2. Hyperparams: https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/lora-hyperparameters-guide
+3. GRPO: https://unsloth.ai/docs/get-started/reinforcement-learning-rl-guide/tutorial-train-your-own-reasoning-model-with-grpo
+4. Specific notebooks:
+   - Qwen Jev style model :https://colab.research.google.com/github/unslothai/notebooks/blob/main/nb/Qwen3_5_(4B)-Decision.ipynb
+   - Qwen reasoning: https://colab.research.google.com/github/unslothai/notebooks/blob/main/nb/Qwen3_(32B)_A100-Reasoning-Conversational.ipynb
+   - Gemma-3-27b: https://colab.research.google.com/github/unslothai/notebooks/blob/main/nb/Gemma3_(27B)_A100-Conversational.ipynb
+   - GPToss-20b: https://colab.research.google.com/github/unslothai/notebooks/blob/main/nb/gpt-oss-(20B)-Fine-tuning.ipynb
